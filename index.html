@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Flashcard Quiz App</h1>
+        <p class="subtitle">Learn, Practice and Improve!</p>
+
+        <div class="progress">
+            <span id="card-count">Card 1 of 5</span>
+        </div>
+
+        <div class="flashcard">
+            <h2 id="question">What is HTML?</h2>
+            <p id="answer" class="hidden">
+                HTML stands for HyperText Markup Language.
+            </p>
+        </div>
+
+        <button id="show-answer">Show Answer</button>
+        <div class="score-section">
+    <p>Score: <span id="score">0</span></p>
+    <button id="correct-answer">I Know This</button>
+    <button id="reset-score">Reset Score</button>
+</div>
+        
+        <div class="buttons">
+            <button id="previous">Previous</button>
+            <button id="next">Next</button>
+            <button id="shuffle">Shuffle Flashcards</button>
+        </div>
+
+        <hr>
+
+        <h2 class="add-title">Add New Flashcard</h2>
+
+        <input type="text" id="new-question"
+            placeholder="Enter your question">
+
+        <textarea id="new-answer"
+            placeholder="Enter your answer"></textarea>
+
+        <button id="add-card">Add Flashcard</button>
+        <button id="delete-card">Delete Current Card</button>
+
+        <p id="message"></p>
+        <hr>
+<h2 class="add-title">Search Flashcard</h2>
+<input type="text" id="search-question" placeholder="Search your question">
+<button id="search-card">Search</button>
+<button id="reset">Reset Flashcards</button>
+<p id="search-message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
